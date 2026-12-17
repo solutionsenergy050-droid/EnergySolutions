@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USA Energy Rates — Compare Electricity Rates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="USA Energy Rates Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+        </span>
+        <span class="brand-text">USA Energy Rates</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#rates">Rates</a>
+        <a href="#regions">Regions</a>
+        <a href="#about">About</a>
+        <a href="#request-quote" class="btn btn-nav">Request Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION WITH SMART SEARCH-TO-FORM BAR -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="badge">U.S. Energy Comparison Tool</span>
+        <h1>Compare USA Energy Rates by ZIP Code or State</h1>
+        <p class="hero-subtitle">
+          Search any location, utility provider, or energy rate question to get personalized rate details sent straight to you.
+        </p>
+
+        <form id="heroSearchForm" class="search-bar" role="search" aria-label="Search energy rates">
+          <div class="search-input-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              id="heroSearchInput"
+              placeholder="Enter ZIP code, state, utility provider, or question..."
+              autocomplete="off"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn-primary search-btn">Search Rates</button>
+        </form>
+
+        <p class="hero-note">
+          Examples: <button type="button" class="chip-link" data-query="Texas residential rates">Texas</button>
+          <button type="button" class="chip-link" data-query="ZIP 10001 electricity rate">10001</button>
+          <button type="button" class="chip-link" data-query="Florida commercial energy rates">Florida commercial</button>
+        </p>
+      </div>
+    </section>
+
+    <!-- QUICK STATS STRIP (EIA BENCHMARKS) -->
+    <section id="rates" class="stats-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>U.S. Benchmark Electricity Rates</h2>
+          <p>Reference averages based on U.S. Energy Information Administration (EIA) September 2026 data.</p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span class="stat-label">U.S. Residential Avg</span>
+            <strong class="stat-value">18.17¢<span>/kWh</span></strong>
+            <span class="stat-meta">Home &amp; apartment usage</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-label">Commercial Avg</span>
+            <strong class="stat-value">14.27¢<span>/kWh</span></strong>
+            <span class="stat-meta">Small &amp; mid-size businesses</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-label">Industrial Avg</span>
+            <strong class="stat-value">9.52¢<span>/kWh</span></strong>
+            <span class="stat-meta">Manufacturing &amp; large loads</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-label">All-Sector Avg</span>
+            <strong class="stat-value">14.62¢<span>/kWh</span></strong>
+            <span class="stat-meta">National blended average</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR REGIONS / STATES GRID -->
+    <section id="regions" class="regions-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Popular States &amp; Regions</h2>
+          <p>Select any state below to pre-fill your rate inquiry and request a tailored comparison.</p>
+        </div>
+
+        <div class="regions-grid">
+          <article class="region-card">
+            <div class="region-top">
+              <h3>New York</h3>
+              <span class="rate-pill">28.42¢/kWh</span>
+            </div>
+            <p>Residential benchmark rate. Deregulated supply options vary by utility zone.</p>
+            <button type="button" class="btn btn-outline check-rate-btn" data-query="New York energy rates (28.42¢/kWh residential)">
+              Check Rates
+            </button>
+          </article>
+
+          <article class="region-card">
+            <div class="region-top">
+              <h3>Pennsylvania</h3>
+              <span class="rate-pill">22.20¢/kWh</span>
+            </div>
+            <p>Residential benchmark rate. Shop fixed or variable plans across local utilities.</p>
+            <button type="button" class="btn btn-outline check-rate-btn" data-query="Pennsylvania energy rates (22.20¢/kWh residential)">
+              Check Rates
+            </button>
+          </article>
+
+          <article class="region-card">
+            <div class="region-top">
+              <h3>Illinois</h3>
+              <span class="rate-pill">19.14¢/kWh</span>
+            </div>
+            <p>Residential benchmark rate. Compare municipal aggregation and supplier offers.</p>
+            <button type="button" class="btn btn-outline check-rate-btn" data-query="Illinois energy rates (19.14¢/kWh residential)">
+              Check Rates
+            </button>
+          </article>
+
+          <article class="region-card">
+            <div class="region-top">
+              <h3>Ohio</h3>
+              <span class="rate-pill">19.09¢/kWh</span>
+            </div>
+            <p>Residential benchmark rate. Multiple competitive suppliers available statewide.</p>
+            <button type="button" class="btn btn-outline check-rate-btn" data-query="Ohio energy rates (19.09¢/kWh residential)">
+              Check Rates
+            </button>
+          </article>
+
+          <article class="region-card">
+            <div class="region-top">
+              <h3>Virginia</h3>
+              <span class="rate-pill">17.74¢/kWh</span>
+            </div>
+            <p>Residential benchmark rate. Request local utility and tariff breakdowns.</p>
+            <button type="button" class="btn btn-outline check-rate-btn" data-query="Virginia energy rates (17.74¢/kWh residential)">
+              Check Rates
+            </button>
+          </article>
+
+          <article class="region-card">
+            <div class="region-top">
+              <h3>Florida</h3>
+              <span class="rate-pill">14.74¢/kWh</span>
+            </div>
+            <p>Residential benchmark rate. Check investor-owned and municipal utility schedules.</p>
+            <button type="button" class="btn btn-outline check-rate-btn" data-query="Florida energy rates (14.74¢/kWh residential)">
+              Check Rates
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT STRIP -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div>
+          <h2>Why Request a Custom Rate Check?</h2>
+          <p>
+            Electricity pricing depends on your exact ZIP code, utility delivery territory, and monthly kWh usage. Submitting your query ensures we send you relevant benchmark data and comparison details directly to your inbox.
+          </p>
+        </div>
+        <ul class="benefits-list">
+          <li>Free, no-obligation rate comparison inquiry</li>
+          <li>Works for residential, commercial, and industrial queries</li>
+          <li>Powered by public EIA benchmark reference data</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- QUERY SUBMISSION FORM SECTION (FORMSPREE) -->
+    <section id="request-quote" class="form-section">
+      <div class="container">
+        <div class="form-card" id="formCard">
+          <div class="form-header">
+            <h2>Get Your Energy Rate Report</h2>
+            <p>Your search query is automatically attached below. Add your details and click send.</p>
+          </div>
+
+          <form
+            id="rateInquiryForm"
+            action="https://formspree.io/f/xeakljyy"
+            method="POST"
+          >
+            <div class="form-group">
+              <label for="search_query">Your Search Query</label>
+              <input
+                type="text"
+                id="search_query"
+                name="search_query"
+                placeholder="e.g., ZIP 77001, California rates, or utility question"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full_name">Full Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="full_name"
+                  name="full_name"
+                  placeholder="Jane Doe"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="jane@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="opt">(optional)</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="(555) 123-4567"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="zip_code">ZIP Code <span class="opt">(optional)</span></label>
+                <input
+                  type="text"
+                  id="zip_code"
+                  name="zip_code"
+                  placeholder="e.g., 10001"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Additional Notes <span class="opt">(optional)</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                placeholder="Tell us your average monthly kWh usage or any specific questions..."
+              ></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="btn btn-primary btn-full">
+              Get My Energy Rate Report
+            </button>
+
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">USA Energy Rates</p>
+        <p class="footer-disclaimer">
+          Rates displayed are for informational comparison based on U.S. Energy Information Administration (EIA) September 2026 benchmark figures.
+        </p>
+      </div>
+      <p class="footer-copy">&copy; 2026 USA Energy Rates. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
